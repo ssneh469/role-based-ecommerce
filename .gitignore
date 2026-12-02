@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment files and secrets (keep example templates)
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Build output and local tooling
+dist/
+**/dist/
+coverage/
+.DS_Store
+Thumbs.db
+npm-debug.log*
